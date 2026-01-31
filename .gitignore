@@ -1,0 +1,37 @@
+# --- outputs / runs ---
+runs/
+outputs/
+results/
+logs/
+
+# --- data (do not commit raw datasets) ---
+data/
+**/data/
+
+# --- python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+.venv*/
+venv/
+env/
+dist/
+build/
+
+# --- notebooks ---
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- archives ---
+*.zip

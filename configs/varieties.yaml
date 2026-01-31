@@ -1,0 +1,28 @@
+varieties:
+  - code: LLD
+    name: Ladin
+    focus: true
+  - code: FUR
+    name: Friulian
+    focus: true
+  - code: VEC
+    name: Venetian
+    focus: true
+  - code: LMO
+    name: Lombard
+    focus: true
+  - code: LIJ
+    name: Ligurian
+    focus: true
+  - code: EML
+    name: Emilian-Romagnol
+  - code: NAP
+    name: Neapolitan
+  - code: PMS
+    name: Piedmontese
+  - code: ROA_TARA
+    name: Tarantino
+  - code: SC
+    name: Sardinian
+  - code: SCN
+    name: Sicilian

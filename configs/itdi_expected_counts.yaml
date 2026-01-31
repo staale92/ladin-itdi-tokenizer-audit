@@ -1,0 +1,24 @@
+expected:
+  dev:
+    total: 6799
+    by_label:
+      FUR: 676
+      LIJ: 617
+      LMO: 1231
+      PMS: 1191
+      SC: 477
+      SCN: 1371
+      VEC: 1236
+
+  test:
+    # Note: the released ITDI test file contains 3 empty lines; official evaluation removes them.
+    total: 11087
+    by_label:
+      EML: 825
+      FUR: 1323
+      LLD: 2200
+      LIJ: 2282
+      LMO: 689
+      NAP: 2026
+      ROA_TARA: 603
+      VEC: 1139

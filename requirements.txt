@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+pyyaml
+regex
+transformers
+tokenizers
+huggingface_hub
+mwparserfromhell

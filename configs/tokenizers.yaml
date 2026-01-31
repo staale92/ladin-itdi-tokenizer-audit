@@ -1,0 +1,9 @@
+tokenizers:
+  - name: mbert_wordpiece
+    hf_id: bert-base-multilingual-cased
+  - name: xlmr_sentencepiece
+    hf_id: xlm-roberta-base
+  - name: gpt2_bytebpe
+    hf_id: gpt2
+  - name: byt5_bytes
+    hf_id: google/byt5-small

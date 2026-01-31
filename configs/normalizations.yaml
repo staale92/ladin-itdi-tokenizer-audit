@@ -1,0 +1,21 @@
+normalizations:
+  - name: original
+    ops: []
+
+  - name: lowercase
+    ops: [lowercase]
+
+  - name: strip_diacritics
+    ops: [strip_diacritics]
+
+  - name: apostrophe_normalize
+    ops: [apostrophe_normalize]
+
+  - name: punctuation_spacing
+    ops: [punctuation_spacing]
+
+  - name: dash_normalize
+    ops: [dash_normalize]
+
+  - name: strip_diacritics+apostrophe
+    ops: [strip_diacritics, apostrophe_normalize]

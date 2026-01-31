@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying LoResLM 2026 paper."
+title: "Ladin ITDI Tokenizer Audit: code and derived statistics"
+version: 1.0.0
+date-released: 2026-01-31
+license: MIT
+authors:
+  - family-names: Staffini
+    given-names: Alessio
+    affiliation: Studio Strata
+repository-code: "https://github.com/staale92/ladin-itdi-tokenizer-audit"
+url: "https://github.com/staale92/ladin-itdi-tokenizer-audit"
+preferred-citation:
+  type: conference-paper
+  title: "Tokenization Cost, Retention, and Orthography Robustness for Ladin and Italian Varieties"
+  authors:
+    - family-names: Staffini
+      given-names: Alessio
+  year: 2026
+  conference:
+    name: "The Second Workshop on Language Models for Low-Resource Languages (LoResLM 2026)"
